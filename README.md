@@ -30,7 +30,7 @@ This project focuses on analyzing sales data using Microsoft Excel to identify s
 
 The dashboard provides an overview of sales performance through KPI summaries and visualizations. Users can filter the data by city, category, and sales channel to explore different aspects of the business.
 
-![Excel Sales Dashboard](Dashboard.JPG)
+![Excel Sales Dashboard](Dashboard.jpg)
 
 ## Key Findings
 - Identified the highest-revenue product category.
