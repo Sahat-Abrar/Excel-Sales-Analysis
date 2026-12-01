@@ -22,7 +22,7 @@ This project focuses on analyzing sales data using Microsoft Excel to identify s
 ## Interactive Dashboard
 The dashboard includes KPI summaries, PivotCharts, and interactive slicers. Users can filter the data by city, category, and sales channel to dynamically explore the results and monitor changes in business performance.
 
-![Excel Sales Dashboard](Dashboard.png)
+!(Dashboard.png)
 
 ## Key Findings
 - Identified the highest-revenue product category.
